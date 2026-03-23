@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Controle Diário</title>
+  <link rel="stylesheet" href="src/css/estilos.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>📋 Controle Diário</h1>
+    <p id="dataAtual"></p>
+
+
+    <div class="card">
+      <h2>✅ Tarefas do Dia</h2>
+
+      <div class="input-group">
+        <input type="text" id="novaTarefa" placeholder="Digite uma tarefa">
+        <button onclick="adicionarTarefa()">Adicionar</button>
+      </div>
+
+      <ul id="listaTarefas"></ul>
+    </div>
+
+    <div class="card">
+      <h2>📝 Anotações</h2>
+      <textarea id="anotacoes" placeholder="Anote aqui tudo que precisa lançar em outros sistemas..."></textarea>
+    </div>
+  </div>
+
+  <script src="src/JV/javascript.js"></script>
+</body>
+</html>
